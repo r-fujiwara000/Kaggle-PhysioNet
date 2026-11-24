@@ -1,0 +1,74 @@
+# ==========================================
+# 学習・推論用データ（同梱しない）
+# ==========================================
+data/train/
+data/test/
+data/train.csv
+data/test.csv
+data/train_csvs/
+data/sample_submission.parquet
+data/generated_train_data/
+data/augmented_train_data/
+data/ptbxl_train_data/
+data/ptbxl_csvs/
+
+# ==========================================
+# モデル重み（同梱しない）
+# ==========================================
+weights/
+
+# Stage0〜2 のコード（hengck23 氏の公開物。同梱せず別途配置）
+libs/
+
+# ==========================================
+# 外部データセット（同梱しない）
+# ==========================================
+ptb-xl-a-large-publicly-available-electrocardiography-dataset-1.0.3/
+
+# ==========================================
+# 生成・出力ファイル
+# ==========================================
+output_*/
+submission.csv
+
+# ==========================================
+# ローカル検証・作業用スクリプト
+# ==========================================
+check_libs.py
+scripts/compare_completion_methods.py
+scripts/compare_completion_oof.py
+scripts/diagnose_folds.py
+scripts/find_best_examples.py
+scripts/render_selected.py
+scripts/render_selected_oof.py
+src/fold_utils.py
+src/rule_based.py
+
+# ==========================================
+# Python
+# ==========================================
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+.env
+venv/
+.venv/
+*.egg
+
+# ==========================================
+# Jupyter
+# ==========================================
+.ipynb_checkpoints/
+*.ipynb
+
+# ==========================================
+# OS・エディタ
+# ==========================================
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+pyrightconfig.json
